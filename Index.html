@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemora - Demi-Fine Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="announcement-bar">
+        Buy 1 Get 1 Free on all Rings! ✨
+    </div>
+
+    <header>
+        <div class="header-main">
+            <div class="header-left">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">&#9776;</button>
+            </div>
+            <div class="header-center">
+                <a href="index.html" class="logo">GEMORA</a>
+            </div>
+            <div class="header-right">
+                <button class="nav-icon" id="login-btn" aria-label="Login or create account">
+                    <img src="https://img.icons8.com/material-outlined/24/000000/user.png" alt="Account"/>
+                </button>
+                <button class="nav-icon" id="cart-btn" aria-label="Open shopping bag">
+                    <img src="https://img.icons8.com/material-outlined/24/000000/shopping-bag--v1.png" alt="Bag"/>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <div class="nav-links" id="nav-links">
+                <a href="#new-arrivals">New Arrivals</a>
+                <a href="#rings">Rings</a>
+                <a href="#necklaces">Necklaces</a>
+                <a href="#earrings">Earrings</a>
+                <a href="#mens">Men's Collection</a>
+                <a href="#custom">Custom</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section class="slideshow-container">
+            <div class="hero-slide fade">
+                <img src="z-image/slide1.png" alt="Jewellery Banner 1">
+            </div>
+            
+            <div class="hero-slide fade">
+                <img src="z-image/slide2.png" alt="Jewellery Banner 2">
+            </div>
+    
+            <div class="hero-slide fade">
+                <img src="z-image/slide3.png" alt="Jewellery Banner 3">
+            </div>
+
+            <div class="hero-slide fade">
+                <img src="z-image/slide4.png" alt="Jewellery Banner 4">
+            </div>
+    
+            <div class="slideshow-dots">
+                <span class="dot"></span> 
+                <span class="dot"></span> 
+                <span class="dot"></span> 
+                <span class="dot"></span> 
+            </div>
+    
+        </section>
+
+
+        <section class="trust-indicators">
+            <div class="indicator">
+                <img src="https://img.icons8.com/ios/50/000000/check-circle-outline.png" alt="Skin Safe" class="indicator-icon"/>
+                <p>18K Gold Vermeil</p>
+            </div>
+            <div class="indicator">
+                <img src="https://img.icons8.com/ios/50/000000/water.png" alt="Waterproof" class="indicator-icon"/>
+                <p>Waterproof</p>
+            </div>
+            <div class="indicator">
+                <img src="https://img.icons8.com/ios/50/000000/shield-ok.png" alt="Anti-Tarnish" class="indicator-icon"/>
+                <p>Anti-Tarnish</p>
+            </div>
+            <div class="indicator">
+                <img src="https://img.icons8.com/ios/50/000000/diamond--v1.png" alt="Lab Diamonds" class="indicator-icon"/>
+                <p>Lab-Grown Diamonds</p>
+            </div>
+        </section>
+
+        <section class="product-grid-section" id="new-arrivals">
+            <h2>New Arrivals</h2>
+            <div class="product-grid">
+                
+                <div class="product-card" style="--i: 1;">
+                    <div class="product-image-container">
+                        <img src="images/Round ring-NK52.webp" alt="Round Ring NK52" class="product-image">
+                        <button class="add-to-bag-btn" data-id="1" data-name="Round Solitaire Ring" data-price="1599" data-img="images/Round ring-NK52.webp">Add to Bag</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Round Solitaire Ring</h3>
+                        <p class="product-desc">Model: NK52, 925 Sterling Silver</p>
+                        <p class="product-price">₹1,599 <span class="original-price">₹2,999</span></p>
+                    </div>
+                </div>
+
+                <div class="product-card" style="--i: 2;">
+                    <div class="product-image-container">
+                        <img src="images/necklace NK27.webp" alt="Dainty Necklace NK27" class="product-image">
+                        <button class="add-to-bag-btn" data-id="2" data-name="Dainty Necklace" data-price="1899" data-img="images/necklace NK27.webp">Add to Bag</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dainty Necklace</h3>
+                        <p class="product-desc">Model: NK27, 18K Gold Plated</p>
+                        <p class="product-price">₹1,899 <span class="original-price">₹3,999</span></p>
+                    </div>
+                </div>
+
+                <div class="product-card" style="--i: 3;">
+                    <div class="product-image-container">
+                        <img src="images/Bracelete- NK025.webp" alt="Classic Bracelet NK025" class="product-image">
+                        <button class="add-to-bag-btn" data-id="3" data-name="Classic Bracelet" data-price="1999" data-img="images/Bracelete- NK025.webp">Add to Bag</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Bracelet</h3>
+                        <p class="product-desc">Model: NK025, Waterproof</p>
+                        <p class="product-price">₹1,999</p>
+                    </div>
+                </div>
+
+                <div class="product-card" style="--i: 4;">
+                    <div class="product-image-container">
+                        <img src="images/Nail Bangle-NK784.webp" alt="Nail Bangle NK784" class="product-image">
+                        <button class="add-to-bag-btn" data-id="4" data-name="Nail Bangle" data-price="2799" data-img="images/Nail Bangle-NK784.webp">Add to Bag</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Nail Bangle</h3>
+                        <p class="product-desc">Model: NK784, Rose Gold Finish</p>
+                        <p class="product-price">₹2,799 <span class="original-price">₹4,499</span></p>
+                    </div>
+                </div>
+
+                <div class="product-card" style="--i: 5;">
+                    <div class="product-image-container">
+                        <img src="images/bracelete-NK001.webp" alt="Classic Bracelet NK001" class="product-image">
+                        <button class="add-to-bag-btn" data-id="5" data-name="Classic Bracelet NK001" data-price="2199" data-img="images/bracelete-NK001.webp">Add to Bag</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Bracelet</h3>
+                        <p class="product-desc">Model: NK001, Sterling Silver</p>
+                        <p class="product-price">₹2,199</p>
+                    </div>
+                </div>
+
+            </div>
+            </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GEMORA</h3>
+                <p>Affordable luxury for the everyday.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <a href="#">New Arrivals</a>
+                <a href="#">Best Sellers</a>
+                <a href="#">Rings</a>
+                <a href="#">Necklaces</a>
+            </div>
+            <div class="footer-section">
+                <h3>Help</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">FAQs</a>
+                <a href="#">Track Order</a>
+            </div>
+            <div class="footer-section">
+                <h3>Stay Connected</h3>
+                <p>Sign up for our newsletter!</p>
+                <input type="email" placeholder="Your email" class="email-signup">
+                <button class="signup-button">Sign Up</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Gemora. All Rights Reserved. (Project by [Your Name])</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-login">&times;</span>
+            <h2>Login or Create Account</h2>
+            <form id="login-form">
+                <label for="mobile-number">Enter Mobile Number:</label>
+                <input type="tel" id="mobile-number" name="mobile-number" placeholder="98765 43210" required>
+                <button type="submit" class="cta-button">Continue</button>
+                <p class="small-text">We'll send you an OTP to verify your number.</p>
+            </form>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <div id="cart-body">
+                </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
