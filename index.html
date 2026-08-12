@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FF6B6B">
     <title>Gemora - Demi-Fine Jewellery</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -12,14 +13,14 @@
 </head>
 <body>
 
-    <div class="announcement-bar">
+    <div class="announcement-bar" role="status" aria-live="polite">
         Buy 1 Get 1 Free on all Rings! 
     </div>
 
     <header>
         <div class="header-main">
             <div class="header-left">
-                <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">&#9776;</button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">&#9776;</button>
             </div>
             <div class="header-center">
                 <a href="index.html" class="logo">GEMORA</a>
@@ -34,7 +35,7 @@
                 </button>
             </div>
         </div>
-        <nav class="header-nav">
+        <nav class="header-nav" role="navigation">
             <div class="nav-links" id="nav-links">
                 <a href="#new-arrivals">New Arrivals</a>
                 <a href="#rings">Rings</a>
@@ -65,11 +66,11 @@
                 <img src="slide4.png" alt="Jewellery Banner 4">
             </div>
     
-            <div class="slideshow-dots">
-                <span class="dot"></span> 
-                <span class="dot"></span> 
-                <span class="dot"></span> 
-                <span class="dot"></span> 
+            <div class="slideshow-dots" role="tablist" aria-label="Slideshow navigation">
+                <span class="dot" role="tab" tabindex="0"></span> 
+                <span class="dot" role="tab" tabindex="0"></span> 
+                <span class="dot" role="tab" tabindex="0"></span> 
+                <span class="dot" role="tab" tabindex="0"></span> 
             </div>
     
         </section>
@@ -195,9 +196,9 @@
         </div>
     </footer>
 
-    <div id="login-modal" class="modal">
+    <div id="login-modal" class="modal" aria-hidden="true">
         <div class="modal-content">
-            <span class="close-btn" id="close-login">&times;</span>
+            <span class="close-btn" id="close-login" role="button" aria-label="Close">&times;</span>
             <h2>Login or Create Account</h2>
             <form id="login-form">
                 <label for="mobile-number">Enter Mobile Number:</label>
@@ -208,15 +209,15 @@
         </div>
     </div>
 
-    <div id="cart-modal" class="modal">
+    <div id="cart-modal" class="modal" aria-hidden="true">
         <div class="modal-content cart-content">
-            <span class="close-btn" id="close-cart">&times;</span>
+            <span class="close-btn" id="close-cart" role="button" aria-label="Close">&times;</span>
             <div id="cart-body">
                 </div>
         </div>
     </div>
 
-    <div id="toast" class="toast"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
 </body>
